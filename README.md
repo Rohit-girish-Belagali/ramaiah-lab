@@ -2,6 +2,8 @@
 
 > **Rohit Girish Belagali** · 25ETIS411089 · Programming Paradigm (CSD207B) assignment
 >
+> Project page: https://ramaiah-lab.vercel.app
+>
 > A student project. Not an official university service. The code and files keep the working name `codelab`.
 
 ![Sign-in screen](screenshots/01-login.png)

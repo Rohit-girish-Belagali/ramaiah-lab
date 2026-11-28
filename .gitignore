@@ -11,3 +11,4 @@ codelab-server.txt
 .DS_Store
 .vercel
 *.docx
+.env*
