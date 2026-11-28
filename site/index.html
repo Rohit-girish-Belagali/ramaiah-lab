@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ramaiah.lab · student project by Rohit Girish Belagali</title>
+<meta name="description" content="A classroom coding lab built in Java: live terminal, hidden tests, class progress. A student project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{--board:#0d4a3e;--deep:#093a31;--chalk:#f4f9f3;--soft:#cfe2d9;--mark:#ffd23f;--ink:#12211c;--paper:#f1f4f1;--muted:#55645d;--line:#dfe5e0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.55 "Avenir Next",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:"Avenir Next Condensed","Barlow Condensed",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1}
+header{background:var(--board);color:var(--chalk);padding:28px 0 0}
+.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.brand{font-weight:700;font-size:21px}
+.brand b{color:var(--mark);font-family:ui-monospace,Menlo,monospace;margin-right:8px}
+.note{font-size:13px;color:var(--soft);border:1px solid #2c6b5a;border-radius:8px;padding:5px 10px}
+h1{font-size:clamp(64px,13vw,164px);margin:56px 0 22px}
+h1 span{display:inline-block;background:var(--mark);color:var(--ink);padding:0 .12em .04em;margin-top:.08em;transform:rotate(-1.2deg)}
+.lead{max-width:560px;font-size:20px;color:var(--soft)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 44px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--mark)}
+.btn.solid{background:var(--mark);color:var(--ink)}
+.btn.line{color:var(--chalk)}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+header img{border:0;border-radius:12px 12px 0 0}
+section{padding:64px 0 0}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:10px}
+section p{max-width:640px;color:var(--muted);margin-bottom:22px}
+.two{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+pre{background:#101d19;color:#e2ece7;border-radius:12px;padding:20px;overflow-x:auto;font:14px/1.7 ui-monospace,Menlo,monospace}
+footer{margin-top:72px;background:var(--deep);color:var(--soft);padding:32px 0;font-size:15px}
+footer strong{color:var(--chalk)}
+footer a{color:var(--mark)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><b>&gt;_</b>ramaiah.lab</div>
+      <div class="note">A student project. Not an official university service.</div>
+    </div>
+    <h1>lab's open.<br><span>lock in.</span></h1>
+    <p class="lead">A classroom coding lab built in Java. Students write code, run it live and hand it in. The teacher sees who has submitted.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://github.com/Rohit-girish-Belagali/ramaiah-lab">View the code on GitHub</a>
+      <a class="btn line" href="#run">How to run it</a>
+    </div>
+    <img src="img/01-login.jpg" alt="The Ramaiah Lab desktop app sign-in screen, with rows of lab computers">
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>A terminal that waits for you</h2>
+    <p>Prompts appear as the program prints them, and what you type shows in its own colour. When a test fails, the app says why.</p>
+    <div class="two">
+      <img src="img/05-live-terminal-waiting.jpg" alt="A Java program asking for a name and age in the live terminal">
+      <img src="img/04-student-wrong-answer.jpg" alt="A failed test explaining that extra prompt text was printed">
+    </div>
+  </section>
+  <section>
+    <h2>The whole class on one screen</h2>
+    <p>One screen per student: passed all tests, passed some, passed none, or not submitted. Shown here with a fictional demo class.</p>
+    <img src="img/08-teacher-dashboard.jpg" alt="Teacher dashboard with a seat map showing 48 of 60 students handed in">
+  </section>
+  <section>
+    <h2>Add a class from Excel</h2>
+    <p>Import a class list, check it before creating logins, and optionally email temporary passwords once the server's email is set up.</p>
+    <div class="two">
+      <img src="img/10-excel-import-preview.jpg" alt="Import preview marking one row with an invalid email address">
+      <img src="img/02-student-home.jpg" alt="Student home screen showing the next assignment">
+    </div>
+  </section>
+  <section id="run">
+    <h2>Run the demo</h2>
+    <p>This website only describes the project. The app is a Java desktop program, so you run it on your computer. It has been tested on macOS only, with JDK 17. C, C++ and Python use Apple's developer tools, and JavaScript needs Node.</p>
+    <pre>git clone https://github.com/Rohit-girish-Belagali/ramaiah-lab.git
+cd ramaiah-lab
+./run-demo.sh</pre>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>Rohit Girish Belagali</strong> · 25ETIS411089 · Programming Paradigm (CSD207B) assignment</p>
+    <p>A student project. Not an official service of Ramaiah University of Applied Sciences. Libraries are credited in the <a href="https://github.com/Rohit-girish-Belagali/ramaiah-lab/blob/main/THIRD_PARTY.md">repository</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

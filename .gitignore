@@ -1,0 +1,13 @@
+build/
+dist/
+data/
+demo-data/
+student-package/
+codelab-backup-*.tar.gz
+codelab-server.crt
+codelab-server.txt
+*.p12
+*.pem
+.DS_Store
+.vercel
+*.docx
