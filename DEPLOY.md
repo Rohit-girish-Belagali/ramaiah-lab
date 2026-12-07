@@ -57,3 +57,24 @@ Email is **off** until you set it up on the server.
   `/etc/codelab/server.p12`, run `deploy.sh update`, and hand out the new student package.
 - Restarting the server signs everyone out. Saved data and drafts are kept.
 - The service user is in the `docker` group, which is powerful. Use this server only for Ramaiah Lab.
+
+## Any Ubuntu server (if you are not using AWS)
+The same installer works on any Ubuntu 22.04 or 24.04 server, for example from another cloud or hosting company.
+
+1. Rent a server with **2 CPUs and 4 GB of memory** (2 GB works for a small group), and allow ports **22** and **8443** in its firewall. Check the provider's current price first.
+2. Make sure you can sign in with `ssh USER@SERVER_IP` and that USER has `sudo`.
+3. Check the server without changing anything:
+   ```bash
+   ./deploy/vps/deploy-vps.sh USER@SERVER_IP --check
+   ```
+4. Install it:
+   ```bash
+   ./deploy/vps/deploy-vps.sh USER@SERVER_IP
+   ```
+5. Give students the `student-package` folder it creates. Email setup is the same as in the section above.
+
+This script has **not been run on a real server yet**. The Docker sandbox it uses was tested on a Mac only. After the first install, test it with one or two people before a lab.
+
+## Putting a name on it
+The installer makes a certificate for the server's **IP address** and the student package trusts exactly that certificate. This keeps passwords encrypted without a domain.
+A friendly web name such as `lab.rohitgb.info` can point to the project **description page** on Vercel (a CNAME record). It cannot point to the server, because the app is a desktop program that connects on port 8443, not a web page.
